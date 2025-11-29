@@ -1,0 +1,43 @@
+.filters {
+    height: 70px;
+    display: flex;
+    gap: 16px;
+}
+
+.filter {
+    height: 36px;
+    padding-inline: 12px;
+    border: 1px solid var(--color-input);
+    border-radius: var(--border-button-radius);
+    color: var(--color-button);
+}
+
+.filters__button{
+    height: 36px;
+    padding-inline: 12px;
+    background-color: var(--color-button);
+    color: var(--color-white);
+    border: none;
+    border-radius: var(--border-button-radius);
+}
+
+.filters__container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filters__sub-container {
+    display: flex;
+    gap: 8px;
+}
+
+.filters__select {
+    min-height: 36px;
+    width: 200px;
+    padding-inline: 12px;
+    border: none;
+    border-radius: var(--border-button-radius);
+    background-color: var(--color-input);
+    color: var(--color-button)
+}
