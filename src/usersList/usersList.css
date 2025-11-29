@@ -1,0 +1,10 @@
+.users-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 16px;
+}
+
+.users-list__title{
+    width: 100%;
+    list-style-type: none;
+}
